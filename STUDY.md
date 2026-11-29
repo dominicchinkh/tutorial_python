@@ -22,3 +22,9 @@
 * [Triangle quest 2](hackerRank/python/triangle_quest_2.py)
 * [Useful data structure](hackerRank/python/useful_data_structure.py)
 * [Zip](hackerRank/python/zipped.py)
+
+### Pattern matching
+* [Find all with pattern](hackerRank/python/findall_with_pattern.py)
+* [Find iterator with pattern](hackerRank/python/finditer_with_pattern.py)
+* [Hex color code](hackerRank/python/hex_color_code.py)
+* [Regex substitution](hackerRank/python/regex_substitution.py)
