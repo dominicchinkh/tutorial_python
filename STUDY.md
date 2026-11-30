@@ -21,6 +21,7 @@
 * [Triangle quest 1](hackerRank/python/triangle_quest_1.py)
 * [Triangle quest 2](hackerRank/python/triangle_quest_2.py)
 * [Useful data structure](hackerRank/python/useful_data_structure.py)
+* [Validate UID](hackerRank/python/validate_uid.py)
 * [Zip](hackerRank/python/zipped.py)
 
 ### Pattern matching
