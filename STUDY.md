@@ -29,6 +29,7 @@
 * [Find iterator with pattern](hackerRank/python/finditer_with_pattern.py)
 * [Hex color code](hackerRank/python/hex_color_code.py)
 * [Regex substitution](hackerRank/python/regex_substitution.py)
+* [Validate credit card number](hackerRank/python/validate_credit_card_number.py)
 
 ### XML
 * [Find maximum depth](hackerRank/python/xml_find_maximum_depth.py)
