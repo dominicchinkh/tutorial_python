@@ -26,7 +26,9 @@
 * [Find iterator with pattern](hackerRank/python/finditer_with_pattern.py)
 * [Hex color code](hackerRank/python/hex_color_code.py)
 * [Regex substitution](hackerRank/python/regex_substitution.py)
+* [Matrix](hackerRank/python/matrix.py)
 * [Validate credit card number](hackerRank/python/validate_credit_card_number.py)
+* [Validate postal code](hackerRank/python/validate_postal_code.py)
 
 ### Math
 * [Maximize it](hackerRank/python/maximize_it.py)
@@ -43,3 +45,9 @@
 ### XML
 * [Find maximum depth](hackerRank/python/xml_find_maximum_depth.py)
 * [Find the score](hackerRank/python/xml_find_the_score.py)
+
+### Decorator
+* [Name directory](hackerRank/python/name_directory.py)
+
+### Numpy
+* [Numpy](hackerRank/python/numpy.py)
