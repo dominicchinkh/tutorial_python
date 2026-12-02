@@ -20,8 +20,8 @@
 #   Tsi
 #   h%x
 #   i #
-#   sM
-#   $a
+#   sM 
+#   $a 
 #   #t%
 #   ir!
 #
@@ -33,9 +33,7 @@
 import re
 
 if __name__ == '__main__':
-    first_multiple_input = input().rstrip().split()
-    n = int(first_multiple_input[0])
-    m = int(first_multiple_input[1])
+    n, m = map(int, input().strip().split())
 
     matrix = []
 
