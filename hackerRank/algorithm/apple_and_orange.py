@@ -66,7 +66,7 @@
 # 1
 # 1
 
-# OUTPUT_PATH=/dev/stdout python3 apple_and_orange.py
+# python3 apple_and_orange.py
 
 def count_apples_and_oranges(s, t, a, b, apples, oranges):
     print(sum([ s <= (a + apple) <= t for apple in apples ]))
