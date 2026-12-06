@@ -45,7 +45,6 @@ if __name__ == '__main__':
         re.sub(
             r"(?<=[A-Za-z0-9])[!@#$%& ]+(?=[A-Za-z0-9])", 
             ' ', 
-            # ''.join([''.join(l) for l in (zip(*matrix))])
             ''.join(map(''.join, zip(*matrix)))
         )
     )

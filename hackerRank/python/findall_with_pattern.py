@@ -41,7 +41,7 @@ if __name__ == '__main__':
     
     matches = re.findall(pattern, s)
     
-    if re.findall(pattern, s):
+    if matches:
         print(*matches, sep="\n")
     else:
         print("-1")

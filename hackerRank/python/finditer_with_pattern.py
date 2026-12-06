@@ -37,7 +37,7 @@ if __name__ == '__main__':
     # past its characters, catching overlapping matches like (0, 1) and (1, 2)
     pattern = rf"(?=({re.escape(k)}))"
     
-    matches = list(re.finditer(pattern, s))
+    matches = re.finditer(pattern, s)
 
     if not matches:
         print("(-1, -1)")
