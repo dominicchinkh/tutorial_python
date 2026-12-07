@@ -39,6 +39,16 @@
 
 import os
 
+# Tracing Sample Input:
+# - k = 3, s = [1, 7, 2, 4]:
+#   - Remainders mod 3: 1 % 3 = 1, 7 % 3 = 1, 2 % 3 = 2, 4 % 3 = 1
+#     -> rem_count = [0, 3, 1].
+#   - Remainder 0: 0 added.
+#   - r = 1 (complements 1 and 2): max(3, 1) = 3 added.
+#   - k is odd, so no middle remainder.
+#   - Result: 3 (e.g., picking 7, 2, 4 avoids any pair summing to a multiple
+#     of 3).
+
 def nonDivisibleSubset(k: int, s: list[int]) -> int:
     
     # Edge case: if k == 1, any sum is divisible by 1, so only 1 element can be picked.
