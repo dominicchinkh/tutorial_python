@@ -39,6 +39,16 @@
 
 import os
 
+# When a problem has a pairwise condition f(a, b) and large n, ask two quick
+# questions before touching sums or combinations:
+#
+# 1. Can I collapse elements into equivalence classes? Here, two numbers with
+#    the same x % k behave identically for divisibility by k.
+#
+# 2. Which buckets are allowed together, and which are mutually exclusive? Once
+#    you group by remainder 0..k-1, it stops being a combinatorics/sum problem
+#    and turns into picking from non-conflicting buckets.
+
 # Tracing Sample Input:
 # - k = 3, s = [1, 7, 2, 4]:
 #   - Remainders mod 3: 1 % 3 = 1, 7 % 3 = 1, 2 % 3 = 2, 4 % 3 = 1
